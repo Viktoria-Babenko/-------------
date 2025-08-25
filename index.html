@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Скрипт дзвінка — Психосоматика / Практика 360°</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;line-height:1.55;margin:24px;color:#0e1b2b}
+  h2{margin:.2em 0 1em}
+  .nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .nav button{border:1px solid #ddd;padding:10px 14px;border-radius:8px;cursor:pointer;background:#fff}
+  .nav button.active{border-color:#6a5ef5;box-shadow:0 0 0 3px rgba(106,94,245,.15)}
+  .block{display:none;border:1px solid #eef0f3;border-radius:12px;padding:16px;margin:0 0 14px;background:#fff}
+  .sub{background:#f8fafc;border:1px solid #eef0f3;border-radius:10px;padding:12px;margin:10px 0}
+  .cols{display:grid;gap:12px}
+  @media(min-width:860px){.cols{grid-template-columns:1fr 1fr}}
+  ul{margin:.3em 0 .8em .9em}
+  .price{font-weight:700}
+  .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .cta a,.cta button{padding:10px 14px;border-radius:8px;border:1px solid #e4e7ec;background:#6a5ef5;color:#fff;text-decoration:none}
+  .ghost{background:#fff;color:#0e1b2b}
+  .hint{font-size:.92rem;color:#4b5563}
+  .tag{display:inline-block;font-size:.82rem;border:1px solid #e5e7eb;border-radius:16px;padding:3px 8px;margin:2px 6px 0 0;background:#f9fafb}
+  .kicker{font-weight:700}
+</style>
+</head>
+<body>
+
+<h2>Скрипт дзвінка — Психосоматика / Практика психолога 360°</h2>
+
+<!-- КНОПКИ-НАВІГАЦІЯ -->
+<div class="nav">
+  <button onclick="showSection('hello', this)" class="active">👋 Привітання</button>
+  <button onclick="showSection('need-psycho', this)">🔎 Виявлення потреби: Психосоматика</button>
+  <button onclick="showSection('need-practice', this)">🔎 Виявлення потреби: Практика 360°</button>
+  <button onclick="showSection('practice360', this)">🎯 Практика психолога 360°</button>
+  <button onclick="showSection('psycho-adult', this)">🌿 Психосоматика — Доросла</button>
+  <button onclick="showSection('psycho-child', this)">🌼 Психосоматика — Дитяча</button>
+  <button onclick="showSection('cta-pay', this)">✅ Призив до дії + Оплата</button>
+</div>
+
+<!-- 1. УНІВЕРСАЛЬНЕ ПРИВІТАННЯ -->
+<section id="hello" class="block" style="display:block">
+  <p>Доброго дня, <b>[Ім’я клієнта]</b>! Мене звати <b>[Ваше ім’я]</b>, я менеджер з навчання школи психології <b>EXPERT</b>.  
+  Ви залишали заявку на наш онлайн-потік — <b>Психосоматика</b> або <b>Практика психолога 360°</b>
+</section>
+
+<!-- 2A. ВИЯВЛЕННЯ ПОТРЕБИ — ПСИХОСОМАТИКА -->
+<section id="need-psycho" class="block">
+  <p class="kicker">Виявлення потреби — якщо клієнт на Психосоматику (дорослу або дитячу)</p>
+  <ul>
+    <li><b>Що саме вас зачепило в нашій рекламі?</b> (тема, результат, сертифікація, формат?)</li>
+    <li><b>Як плануєте використовувати знання:</b> для особистої роботи чи професійної практики?</li>
+    <li><b>Яке напрямок цікавить більше:</b> дитяча чи доросла психосоматика?</li>
+    <li>Чи важлива для вас <b>сертифікація ISO</b> (укр/англ) для резюме/портфоліо?</li>
+  </ul>
+  <p class="hint">Місток: «Клас, під ваші задачі підійде [доросла/дитяча] психосоматика. Коротко розкажу формат і що саме отримаєте…»</p>
+</section>
+
+<!-- 2B. ВИЯВЛЕННЯ ПОТРЕБИ — ПРАКТИКА 360° -->
+<section id="need-practice" class="block">
+  <p class="kicker">Виявлення потреби — якщо клієнт на Практику психолога 360°</p>
+  <ul>
+    <li><b>Що саме вас зачепило в нашій рекламі?</b> (жива практика, супервізія, сертифікація?)</li>
+    <li><b>Як плануєте використовувати знання:</b> стартувати консультації чи підсилити поточну практику?</li>
+    <li><b>Що важливіше зараз:</b> більше живої практики чи чіткий алгоритм проведення сесій?</li>
+    <li>Які запити плануєте брати (сімейна, КПТ, дитяча/підліткова, військова, стосунки)?</li>
+  </ul>
+  <p class="hint">Місток: «Супер, саме під це створена Практика 360° — дає і алгоритм, і відпрацювання під супервізією…»</p>
+</section>
+
+<!-- 3. ПРАКТИКА ПСИХОЛОГА 360° -->
+<section id="practice360" class="block">
+  <h3>Практика психолога 360° - Старт 5 Вересня</h3>
+  <div class="cols">
+    <div class="sub">
+      <p class="kicker">Формат</p>
+      <ul>
+        <li>Тривалість: <b>6 тижнів</b>, онлайн (Zoom) + записи</li>
+        <li>Живі демонстрації + ваша відпрацювання в ролі психолога</li>
+        <li>Супервізія, чек-листи, шаблони, гіди</li>
+        <li>Сертифікація: <b>2 сертифікати ISO</b> (укр/англ)</li>
+      </ul>
+    </div>
+    <div class="sub">
+      <p class="kicker">Переваги</p>
+      <ul>
+        <li>Алгоритм сесії «від запиту до результату»</li>
+        <li>Практика КПТ, тілесно-орієнтованих технік, роботи з емоціями</li>
+        <li>Розбір консультацій під супервізією</li>
+      </ul>
+    </div>
+  </div>
+  <div class="cols">
+    <div class="sub">
+      <p class="kicker">Навички</p>
+      <ul>
+        <li>Проведення повноцінної 50–60 хв сесії</li>
+        <li>Збір анамнезу, гіпотеза, план втручання</li>
+        <li>Документація: нотатки, план, чек-листи</li>
+      </ul>
+    </div>
+    <div class="sub">
+  <h3>ТАРИФИ</h3>
+
+  <h4>🎓 Standard — <b>6100 грн</h4>
+  <ul>
+    <li>6 Zoom-лекцій з практикуючими психологами / супервізорами</li>
+    <li>Запис усіх лекцій та демо-сесій</li>
+    <li>Додаткові матеріали, презентації</li>
+    <li>Чат-community для спілкування з колегами</li>
+    <li><b>Сертифікати ISO</b> двома мовами (18 акад. годин)</li>
+  </ul>
+
+  <h4>🚀 VIP — <b>9500 грн</b></h4>
+  <ul>
+    <li>6 Zoom-лекцій з практикуючими психологами / супервізорами</li>
+    <li>Запис усіх лекцій та демо-сесій</li>
+    <li>Додаткові матеріали, презентації</li>
+    <li>Чат-community для спілкування з колегами</li>
+    <li><b>Сертифікати ISO</b> двома мовами (24 акад. години)</li>
+    <li><b>+ 3 індивідуальні Zoom-практики</b> з обраним психологом і темою для глибшого розуміння технік та напрацювання практики</li>
+  </ul>
+
+
+  <p class="hint">Оплата частинами: Monobank / ПриватБанк — до 10 платежів</p>
+  
+</section>
+
+<!-- 4. ПСИХОСОМАТИКА — ДОРОСЛА -->
+<section id="psycho-adult" class="block">
+  <h3>Психосоматика — Доросла - Старт 17 Вересня</h3>
+  <div class="sub">
+    <p class="kicker">Формат та час </p>
+    <ul>
+      <li>Тривалість: <b>5 тижнів</b>, онлайн (Zoom) + записи</li>
+      <li>Лекції: <b>середа та п’ятниця о 18:30</b></li>
+      <li>Сертифікація: <b>ISO</b> (укр/англ)</li>
+    </ul>
+  </div>
+
+  <div class="cols">
+    <div class="sub">
+      <p class="price">Ціна Standard: <b>6100 грн</b></p>
+<ul>
+  <li>Усі лекції (модулі) + записи</li>
+  <li>Робочі зошити та презентації</li>
+  <li>Кейс-розбори дорослих клієнтів</li>
+  <li>Тілесно-орієнтовані практики, КПТ-протоколи</li>
+  <li>Групова підтримка + чат-спільнота</li>
+  <li><b>Сертифікат ISO</b> (укр/англ) — <b>44 академічних годин</b></li>
+</ul>
+
+      <p class="kicker">Навички (Standard)</p>
+      <ul>
+        <li>Розпізнавання симптомів як повідомлень тіла</li>
+        <li>План саморегуляції: дихання, заземлення, релаксація</li>
+        <li>Побудова стратегії змін та профілактики рецидивів</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <p class="price">Ціна VIP: <b>9100 грн</b></p>
+<ul>
+  <li>Усе, що входить у Standard</li>
+  <li>Міні-група / супервізійні зустрічі з експертом</li>
+  <li>Персональний фідбек по 1–2 ваших кейсах</li>
+  <li>Додаткові матеріали (шаблони, чек-листи, гіди)</li>
+  <li>3 індивідуальні Zoom-практики з обраним психологом і темою</li>
+  <li><b>Сертифікат ISO</b> (укр/англ) — <b>52 академічні години</b></li>
+</ul>
+      <p class="kicker">Навички (VIP)</p>
+      <ul>
+        <li>Поглиблена діагностика тригерів і схем мислення</li>
+        <li>Тонка настройка протоколів під клієнта</li>
+        <li>Готовність брати платні кейси одразу після курсу</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tag">Дорослі</div><div class="tag">КПТ</div><div class="tag">Тілесні практики</div>
+</section>
+
+<!-- 5. ПСИХОСОМАТИКА — ДИТЯЧА -->
+<section id="psycho-child" class="block">
+  <h3>Психосоматика — Дитяча - Старт 21 Жовтня</h3>
+  <div class="sub">
+    <p class="kicker">Формат та час</p>
+    <ul>
+      <li>Тривалість: <b>5 тижнів</b>, онлайн (Zoom) + записи</li>
+      <li>Лекції: <b>вівторок та четвер о 19:00</b></li>
+      <li>Сертифікація: <b>ISO</b> (укр/англ)</li>
+    </ul>
+  </div>
+
+  <div class="cols">
+    <div class="sub">
+      <p class="price">Ціна Standard: <b>5900 грн</b></p>
+  <ul>
+    <li>Лекції + записи, робочі матеріали для віку 6–12 та 13–17</li>
+    <li>Ігрові, арт- і сенсомоторні техніки</li>
+    <li>Комунікація з батьками: угода, домашні завдання</li>
+    <li><b>Сертифікат ISO</b> (укр/англ) — <b>38 академічних годин</b></li>
+  </ul>
+  
+      <p class="kicker">Навички (Standard)</p>
+      <ul>
+        <li>Розпізнавання дитячих психосоматичних проявів</li>
+        <li>Побудова безпечного контакту з дитиною</li>
+        <li>Кейс-менеджмент «дитина—сім’я—школа»</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+       <p class="price">Ціна VIP: <b>8900 грн</b></p>
+  <ul>
+    <li>Супервізійні зустрічі в міні-групі</li>
+    <li>Фідбек по 1–2 дитячих кейсах</li>
+    <li>Пам’ятки для батьків + скрипти взаємодії</li>
+    <li><b>Сертифікат ISO</b> (укр/англ) — <b>45 академічних годин</b></li>
+  </ul>
+  
+      <p class="kicker">Навички (VIP)</p>
+      <ul>
+        <li>Тонке налаштування протоколів під вік/ситуацію</li>
+        <li>Взаємодія з суміжними спеціалістами за потреби</li>
+        <li>Готові сценарії сесій 6–12 і 13–17</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tag">Діти та підлітки</div><div class="tag">Ігрові/арт-техніки</div><div class="tag">Робота з родиною</div>
+</section>
+
+<!-- 6. CTA + ОПЛАТА -->
+<section id="cta-pay" class="block">
+  <h3>Забронюємо місце?</h3>
+<p>Давайте зафіксуємо за вами місце 👇  
+На який формат бронюэмо мысце \ реєструемось — <b>Standard</b> чи <b>VIP</b>?</p>
+
+<p><span class="kicker" style="color:#d62828;">Менеджер (проговорює обов’язково):</span>  
+«Щоб підтвердити бронь і зафіксувати для вас ціну, потрібно оформити оплату сьогодні.  
+Зручніше зробити <b>оплату частинами</b> через Monobank / ПриватБанк до 10 платежів чи <b>повну оплату</b> одним платежем?»</p>
+
+<div class="sub">
+  <p class="kicker">Способи оплати</p>
+  <ul>
+    <li><b>Оплата частинами</b> Monobank / ПриватБанк — до 10 платежів (оформлення 2–3 хв).</li>
+    <li><b>Повна оплата</b> — рахунок/посилання, квитанція на e-mail чи у чат.</li>
+    <li><b>Юридичні реквізити школи</b> — для ФОП/ТОВ за потреби.</li>
+  </ul>
+</div>
+
+<p><b>📩 Призив до дії:</b>  
+«Тоді бронюємо за вами місце ✅ і я одразу надсилаю посилання для оплати. Підтверджуємо Standard чи VIP?»</p>
+  
+  </div>
+</section>
+
+<script>
+function showSection(id, btn){
+  document.querySelectorAll('.block').forEach(b=>b.style.display='none');
+  document.getElementById(id).style.display='block';
+  document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+}
+</script>
+
+</body>
+</html>
